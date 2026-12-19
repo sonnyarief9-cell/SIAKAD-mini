@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="1000" height="560" fill="#fff"/><style>.e{fill:#eef5ff;stroke:#183b66;stroke-width:2}.t{font:bold 16px Arial}.f{font:14px Arial}</style>
+<g transform="translate(20,20)"><rect class="e" width="190" height="150"/><text class="t" x="10" y="25">users</text><text class="f" x="10" y="55">id PK</text><text class="f" x="10" y="80">name, email UNIQUE</text><text class="f" x="10" y="105">password, role</text></g>
+<g transform="translate(280,20)"><rect class="e" width="190" height="150"/><text class="t" x="10" y="25">mahasiswas</text><text class="f" x="10" y="55">id PK, user_id FK</text><text class="f" x="10" y="80">nim UNIQUE, nama</text><text class="f" x="10" y="105">program_studi, angkatan, foto</text></g>
+<g transform="translate(540,20)"><rect class="e" width="190" height="150"/><text class="t" x="10" y="25">dosens</text><text class="f" x="10" y="55">id PK, user_id FK</text><text class="f" x="10" y="80">nidn UNIQUE, nama</text><text class="f" x="10" y="105">bidang_keahlian</text></g>
+<g transform="translate(800,20)"><rect class="e" width="180" height="150"/><text class="t" x="10" y="25">mata_kuliahs</text><text class="f" x="10" y="55">id PK</text><text class="f" x="10" y="80">kode UNIQUE, nama</text><text class="f" x="10" y="105">sks, semester</text></g>
+<g transform="translate(540,250)"><rect class="e" width="190" height="150"/><text class="t" x="10" y="25">kelas</text><text class="f" x="10" y="55">id PK</text><text class="f" x="10" y="80">mata_kuliah_id FK</text><text class="f" x="10" y="105">dosen_id FK, kode UNIQUE</text></g>
+<g transform="translate(280,250)"><rect class="e" width="190" height="150"/><text class="t" x="10" y="25">krs</text><text class="f" x="10" y="55">id PK</text><text class="f" x="10" y="80">mahasiswa_id FK</text><text class="f" x="10" y="105">kelas_id FK, nilai, status</text><text class="f" x="10" y="130">UNIQUE(mahasiswa_id,kelas_id)</text></g>
+<path d="M210 95H280M470 95H540M730 95H800M635 170V250M470 325H540" fill="none" stroke="#555" stroke-width="2"/>
+</svg>
