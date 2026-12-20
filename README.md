@@ -13,10 +13,10 @@ Laragon saat ini diarahkan ke folder `C:\laragon\bin\php\php-8.3.33-Win32-vs16-x
 
 ## Impor Database SQL
 
-Database lengkap beserta data tersedia di [database/siakad_dump.sql](database/siakad_dump.sql). Untuk mengimpor:
+Database lengkap beserta data tersedia di [docs/siakad_dump.sql](docs/siakad_dump.sql). Untuk mengimpor:
 
 ```powershell
-C:\laragon\bin\mysql\mysql-8.0.30-winx64\bin\mysql.exe -h 127.0.0.1 -u root < C:\laragon\www\SIAKAD\database\siakad_dump.sql
+C:\laragon\bin\mysql\mysql-8.0.30-winx64\bin\mysql.exe -h 127.0.0.1 -u root < C:\laragon\www\SIAKAD\docs\siakad_dump.sql
 ```
 
 Dump ini membuat database `siakad` bila belum ada dan memuat struktur serta data bawaan. Akun demo menggunakan password `password`.
