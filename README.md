@@ -11,6 +11,16 @@ php artisan serve
 Jika terminal lama masih tidak mengenali `php`, tutup dan buka terminal baru/VS Code agar PATH diperbarui, lalu jalankan `php -v`.
 Laragon saat ini diarahkan ke folder `C:\laragon\bin\php\php-8.3.33-Win32-vs16-x64`; folder tersebut telah diisi runtime PHP 8.1.10 yang tersedia agar perintah `php` dapat ditemukan.
 
+## Impor Database SQL
+
+Database lengkap beserta data tersedia di [database/siakad_dump.sql](database/siakad_dump.sql). Untuk mengimpor:
+
+```powershell
+C:\laragon\bin\mysql\mysql-8.0.30-winx64\bin\mysql.exe -h 127.0.0.1 -u root < C:\laragon\www\SIAKAD\database\siakad_dump.sql
+```
+
+Dump ini membuat database `siakad` bila belum ada dan memuat struktur serta data bawaan. Akun demo menggunakan password `password`.
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
