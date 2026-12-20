@@ -25,6 +25,10 @@ Dump ini membuat database `siakad` bila belum ada dan memuat struktur serta data
 
 Gunakan [database/siakad_phpmyadmin.sql](database/siakad_phpmyadmin.sql). Buat database terlebih dahulu melalui panel hosting/phpMyAdmin, pilih database tersebut, buka menu **Import**, pilih berkas ini, lalu klik **Import**. SQL ini tidak memuat perintah `CREATE DATABASE`/`USE` agar sesuai akun hosting yang tidak memiliki izin membuat database.
 
+### Import REST API ke Postman
+
+Di Postman pilih **Import**, lalu pilih [docs/postman_siakad.json](docs/postman_siakad.json). Atur variabel collection `baseUrl` dan `token` sebelum menjalankan request. Koleksi ini berisi 10 request REST API SIAKAD Mini beserta contoh respons.
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
